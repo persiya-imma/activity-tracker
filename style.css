@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    margin: 50px auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+li {
+    list-style: none;
+    margin: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: green;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}

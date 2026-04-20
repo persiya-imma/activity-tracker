@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Summary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Summary Page</h1>
+
+    <p id="finalResult"></p>
+
+    <button onclick="goBack()">← Back</button>
+</div>
+
+<script>
+    const completed = localStorage.getItem("completedCount");
+    const total = localStorage.getItem("totalCount");
+
+    document.getElementById("finalResult").innerText =
+        completed + " out of " + total + " activities completed";
+
+    function goBack() {
+        window.location.href = "index.html";
+    }
+</script>
+
+</body>
+</html>
